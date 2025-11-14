@@ -1,0 +1,79 @@
+{
+  "sheet_info": {
+    "1": {
+      "sheet_name": "Device",
+      "gid": "0",
+      "id": "1szG_5MT6GE1R5mh1bM-UYAb3hrbiewXDQLSrBirDm8M",
+      "read_rules": {
+        "start_columns": ["B", "C"],
+        "start_row": 2,
+        "end_conditions": ["empty_column_B"],
+        "output_file": "outputs/device.json",
+        "clean_file": "clean_done/device.cleaned.json"
+      },
+      "clean_config": {
+        "input_path": "clean_done/device.cleaned.json",
+        "module_map": {
+          "device.json": "device"
+        }
+      }
+    },
+    "2": {
+      "sheet_name": "Tenant",
+      "gid": "806512458",
+      "id": "1szG_5MT6GE1R5mh1bM-UYAb3hrbiewXDQLSrBirDm8M",
+      "read_rules": {
+        "start_columns": ["A", "B", "C", "F", "G", "H"],
+        "start_row": 2,
+        "end_conditions": ["Tổng cộng thuê+test"],
+        "output_file": "outputs/tenant.json",
+        "clean_file": "clean_done/tenant.cleaned.json"
+      },
+      "clean_config": {
+        "input_path": "clean_done/tenant.cleaned.json",
+        "module_map": {
+          "tenant.json": "tenant"
+        }
+      }
+    },
+    "3": {
+      "sheet_name": "Buyer",
+      "gid": "1671564674",
+      "id": "1szG_5MT6GE1R5mh1bM-UYAb3hrbiewXDQLSrBirDm8M",
+      "read_rules": {
+        "start_columns": ["A", "B", "C", "F"],
+        "start_row": 2,
+        "end_conditions": ["đang vận hành cho thuê giúp", "Tổng máy bán"],
+        "output_file": "outputs/buyer.json",
+        "clean_file": "clean_done/buyer.cleaned.json"
+      },
+      "clean_config": {
+        "input_path": "clean_done/buyer.cleaned.json",
+        "module_map": {
+          "buyer.json": "buyer"
+        }
+      }
+    }
+  },
+  "redis": {
+    "redis_config": {
+      "host": "localhost",
+      "port": 6379,
+      "db": 0,
+      "password": null
+    },
+    "redis_server_path": "redis/redis-server",
+    "prefix_cache_key_name": "python_cache",
+    "file_paths": [
+      "clean_done/buyer.cleaned.json",
+      "clean_done/device.cleaned.json",
+      "clean_done/tenant.cleaned.json",
+      "list_data/buyer.list.json",
+      "list_data/device.list.json",
+      "list_data/tenant.list.json",
+      "list_data/device_login.list.json",
+      "list_data/device_states.list.json",
+      "snapshots/*.json"
+    ]
+  }
+}
