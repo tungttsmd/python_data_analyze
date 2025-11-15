@@ -1,0 +1,806 @@
+[
+  {
+    "id": 1,
+    "username": "pikaduts",
+    "alias": "PikadutS",
+    "devices": [
+      "313"
+    ],
+    "password": ""
+  },
+  {
+    "id": 2,
+    "username": "itz_drippyasf",
+    "alias": "Drippyasf",
+    "devices": [
+      "609",
+      "254"
+    ],
+    "password": "tự chạy"
+  },
+  {
+    "id": 3,
+    "username": "ptrung",
+    "alias": "phú trung",
+    "devices": [
+      "119"
+    ],
+    "password": "trung03954"
+  },
+  {
+    "id": 4,
+    "username": "lycoris0512",
+    "alias": "Lycoris",
+    "devices": [
+      "237"
+    ],
+    "password": "Lycoris40505"
+  },
+  {
+    "id": 5,
+    "username": "silentfits",
+    "alias": "silentfits",
+    "devices": [
+      "296",
+      "331",
+      "115"
+    ],
+    "password": "silentfits70999"
+  },
+  {
+    "id": 6,
+    "username": "lycoris0512",
+    "alias": "Lycoris",
+    "devices": [
+      "252"
+    ],
+    "password": "Lycoris40505"
+  },
+  {
+    "id": 7,
+    "username": "ngocvinh223_54557",
+    "alias": "ngoc vinh",
+    "devices": [
+      "347"
+    ],
+    "password": "Vinh2693"
+  },
+  {
+    "id": 8,
+    "username": "chaudz331",
+    "alias": "Godd",
+    "devices": [
+      "312"
+    ],
+    "password": "victory410"
+  },
+  {
+    "id": 9,
+    "username": "",
+    "alias": "O Bê",
+    "devices": [
+      "501"
+    ],
+    "password": ""
+  },
+  {
+    "id": 10,
+    "username": "hlbb",
+    "alias": "HoangLoveBB",
+    "devices": [
+      "429"
+    ],
+    "password": ""
+  },
+  {
+    "id": 11,
+    "username": "lycoris0512",
+    "alias": "Lycoris",
+    "devices": [
+      "432",
+      "438"
+    ],
+    "password": ""
+  },
+  {
+    "id": 12,
+    "username": "lycoris0512",
+    "alias": "Lycoris",
+    "devices": [
+      "428"
+    ],
+    "password": ""
+  },
+  {
+    "id": 13,
+    "username": "vud49",
+    "alias": "vud49",
+    "devices": [
+      "442"
+    ],
+    "password": "Vud90082@"
+  },
+  {
+    "id": 14,
+    "username": "lycoris0512",
+    "alias": "Lycoris",
+    "devices": [
+      "218"
+    ],
+    "password": "Lycoris40505"
+  },
+  {
+    "id": 15,
+    "username": "Anh Long",
+    "alias": "Anh Long",
+    "devices": [
+      "619",
+      "620",
+      "621",
+      "622",
+      "623",
+      "624",
+      "625",
+      "626",
+      "627",
+      "628",
+      "630",
+      "631",
+      "632",
+      "633",
+      "407",
+      "410",
+      "404",
+      "446",
+      "460",
+      "448"
+    ],
+    "password": ""
+  },
+  {
+    "id": 16,
+    "username": "siv6991",
+    "alias": "Siv",
+    "devices": [
+      "635",
+      "411",
+      "317",
+      "412",
+      "518",
+      "121",
+      "444",
+      "645",
+      "524",
+      "111",
+      "636",
+      "120",
+      "644",
+      "634",
+      "344",
+      "504",
+      "505"
+    ],
+    "password": ""
+  },
+  {
+    "id": 17,
+    "username": "not_mez",
+    "alias": "Mash",
+    "devices": [
+      "529",
+      "122"
+    ],
+    "password": ""
+  },
+  {
+    "id": 18,
+    "username": "",
+    "alias": "Anh Duy",
+    "devices": [
+      "339"
+    ],
+    "password": ""
+  },
+  {
+    "id": 19,
+    "username": "",
+    "alias": "Nhật Eric",
+    "devices": [
+      "642",
+      "107"
+    ],
+    "password": ""
+  },
+  {
+    "id": 20,
+    "username": "",
+    "alias": "Nhật Eric",
+    "devices": [
+      "637",
+      "639",
+      "641"
+    ],
+    "password": ""
+  },
+  {
+    "id": 21,
+    "username": "",
+    "alias": "Vu Cong",
+    "devices": [
+      "629",
+      "707",
+      "436",
+      "711"
+    ],
+    "password": ""
+  },
+  {
+    "id": 22,
+    "username": "Khánh",
+    "alias": "Khánh",
+    "devices": [
+      "716"
+    ],
+    "password": ""
+  },
+  {
+    "id": 23,
+    "username": "Khánh",
+    "alias": "Khánh",
+    "devices": [
+      "730",
+      "340*"
+    ],
+    "password": ""
+  },
+  {
+    "id": 24,
+    "username": "",
+    "alias": "Vu Cong",
+    "devices": [
+      "285"
+    ],
+    "password": ""
+  },
+  {
+    "id": 25,
+    "username": "",
+    "alias": "Ngọc",
+    "devices": [
+      "258"
+    ],
+    "password": ""
+  },
+  {
+    "id": 26,
+    "username": "Anh Tuy",
+    "alias": "Anh Tuy",
+    "devices": [
+      "712",
+      "713",
+      "714",
+      "715",
+      "718"
+    ],
+    "password": ""
+  },
+  {
+    "id": 27,
+    "username": "Anh Long",
+    "alias": "Anh Thức",
+    "devices": [
+      "332",
+      "333",
+      "334",
+      "335",
+      "336"
+    ],
+    "password": ""
+  },
+  {
+    "id": 28,
+    "username": "atqoiu",
+    "alias": "1ahtu",
+    "devices": [
+      "728"
+    ],
+    "password": "atqoiu092"
+  },
+  {
+    "id": 29,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "425",
+      "449",
+      "450",
+      "451",
+      "457",
+      "462",
+      "463",
+      "464"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 30,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "1001",
+      "1002",
+      "1003",
+      "1004",
+      "1005",
+      "1006",
+      "1007",
+      "1008",
+      "1009",
+      "1010"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 31,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "509",
+      "291",
+      "295",
+      "2107",
+      "265"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 32,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "503"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 33,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "271",
+      "275",
+      "282",
+      "510",
+      "511"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 34,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "351",
+      "352",
+      "353",
+      "354",
+      "355",
+      "356",
+      "357",
+      "284",
+      "268",
+      "264"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 35,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "358",
+      "359"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 36,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "224",
+      "251",
+      "257",
+      "265"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 37,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "260",
+      "253",
+      "201",
+      "202",
+      "203",
+      "204"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 38,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "320",
+      "328",
+      "435"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 39,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "206",
+      "207",
+      "208",
+      "209",
+      "210",
+      "211",
+      "213",
+      "214"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 40,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "212"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 41,
+    "username": "bakane",
+    "alias": "bakane",
+    "devices": [
+      "1022",
+      "1023",
+      "1024",
+      "1025",
+      "1026",
+      "1027",
+      "1028",
+      "1029",
+      "1030",
+      "1031",
+      "1032",
+      "1033",
+      "1034",
+      "1035",
+      "1036",
+      "1037",
+      "1038",
+      "1039",
+      "1040",
+      "1041",
+      "1042",
+      "1043",
+      "1044",
+      "1045",
+      "1046",
+      "1047",
+      "1048",
+      "1049",
+      "1050",
+      "1051",
+      "1052",
+      "1053",
+      "1054",
+      "1055",
+      "1056",
+      "1057",
+      "1058",
+      "1059"
+    ],
+    "password": "Bakane5633"
+  },
+  {
+    "id": 42,
+    "username": "haohao9722",
+    "alias": "灏灏",
+    "devices": [
+      "720",
+      "721",
+      "725",
+      "732",
+      "733"
+    ],
+    "password": "tự chạy"
+  },
+  {
+    "id": 43,
+    "username": "haohao9722",
+    "alias": "灏灏",
+    "devices": [
+      "136",
+      "139",
+      "325",
+      "347",
+      "321",
+      "348",
+      "324",
+      "301",
+      "337"
+    ],
+    "password": "tự chạy"
+  },
+  {
+    "id": 44,
+    "username": "haohao9722",
+    "alias": "灏灏",
+    "devices": [
+      "103",
+      "132",
+      "116",
+      "135",
+      "114",
+      "108",
+      "126",
+      "131",
+      "134",
+      "133"
+    ],
+    "password": "tự chạy"
+  },
+  {
+    "id": 45,
+    "username": "haohao9722",
+    "alias": "灏灏",
+    "devices": [
+      "701",
+      "703",
+      "704",
+      "709",
+      "710",
+      "736",
+      "739",
+      "419"
+    ],
+    "password": "tự chạy"
+  },
+  {
+    "id": 46,
+    "username": "haohao9722",
+    "alias": "灏灏",
+    "devices": [
+      "401",
+      "402",
+      "409",
+      "522",
+      "523"
+    ],
+    "password": "tự chạy"
+  },
+  {
+    "id": 47,
+    "username": "haohao9722",
+    "alias": "灏灏",
+    "devices": [
+      "420",
+      "342"
+    ],
+    "password": "tự chạy"
+  },
+  {
+    "id": 48,
+    "username": "haohao9722",
+    "alias": "灏灏",
+    "devices": [
+      "129"
+    ],
+    "password": "tự chạy"
+  },
+  {
+    "id": 49,
+    "username": "haohao9722",
+    "alias": "灏灏",
+    "devices": [
+      "310"
+    ],
+    "password": "tự chạy"
+  },
+  {
+    "id": 50,
+    "username": "haohao9722",
+    "alias": "灏灏",
+    "devices": [
+      "617"
+    ],
+    "password": "tự chạy"
+  },
+  {
+    "id": 51,
+    "username": "haohao9722",
+    "alias": "灏灏",
+    "devices": [
+      "453",
+      "455",
+      "456",
+      "303",
+      "305",
+      "308",
+      "316",
+      "330"
+    ],
+    "password": "tự chạy"
+  },
+  {
+    "id": 52,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "512",
+      "514",
+      "517"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 53,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "223",
+      "227",
+      "231",
+      "263"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 54,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "240",
+      "233",
+      "226",
+      "215",
+      "230",
+      "220",
+      "236"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 55,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "241",
+      "242",
+      "243"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 56,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "247",
+      "216",
+      "228",
+      "250"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 57,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "238",
+      "246",
+      "255",
+      "244",
+      "232",
+      "256",
+      "235"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 58,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "225",
+      "205",
+      "217",
+      "245",
+      "222",
+      "229"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 59,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "234",
+      "221"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 60,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "219"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 61,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "406"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 62,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "259",
+      "513"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 63,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "349",
+      "350",
+      "360"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 64,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "1014",
+      "1015",
+      "1016",
+      "1017"
+    ],
+    "password": "Slayer2858"
+  },
+  {
+    "id": 65,
+    "username": "Slayer",
+    "alias": "Slayer",
+    "devices": [
+      "1019",
+      "1020",
+      "1021"
+    ],
+    "password": "Slayer2858"
+  }
+]

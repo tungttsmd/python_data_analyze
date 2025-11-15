@@ -36,18 +36,25 @@ def connect_to_redis():
         print_success("Kết nối Redis thành công!")
         return r
     except ConnectionError:
-        print_error("Không thể kết nối tới Redis. Vui lòng kiểm tra lại cấu hình hoặc bật Redis.")
+        print_error("Không thể kết nối tới Redis. Thử khởi động redis...")
         return None
 
 # Hàm khởi động Redis nếu chưa bật
 def start_redis():
     try:
-        print(f"{Fore.YELLOW}Đang khởi động Redis...{Style.RESET_ALL}")
-        subprocess.Popen([REDIS_SERVER_PATH])  # Khởi động Redis với cấu hình mặc định
-        print_success("Redis đã được khởi động thành công!")
+        print(f"{Fore.YELLOW}Đang khởi động Redis (ẩn nền)...{Style.RESET_ALL}")
+
+        redis_exe = f'"{REDIS_SERVER_PATH}.exe"'
+
+        # Chạy Redis ở chế độ không cửa sổ + tách tiến trình
+        cmd = f'powershell -WindowStyle Hidden -Command "Start-Process {redis_exe} -WindowStyle Hidden"'
+
+        os.system(cmd)
+
+        print_success("Redis đã được khởi động ẩn hoàn toàn!")
         return True
     except Exception as e:
-        print_error(f"Đã xảy ra lỗi khi khởi động Redis: {e}")
+        print_error(f"Lỗi khi khởi động Redis: {e}")
         return False
 
 # Hàm làm sạch dữ liệu trong Redis
